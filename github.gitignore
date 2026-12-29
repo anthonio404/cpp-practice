@@ -1,0 +1,16 @@
+# Compiled executable files
+*.executable
+
+# Temporary files
+*.o
+*.obj
+
+# VS Code local settings
+.vscode/
+
+#jupyter temporary files
+.ipynb_checkpoints/
+
+# Debug files
+*.pdb
+*.ilk
